@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "generated_at": "2026-03-10T00:00:00Z",
+    "model": "sample",
+    "domains": ["여신", "수신", "디지털"],
+    "difficulty": "beginner",
+    "total_questions": 1,
+    "domain_distribution": {
+      "여신": 1
+    },
+    "group_distribution": {
+      "점수 계산 요청": 1
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "domain": "여신",
+      "group": "점수 계산 요청",
+      "type": "통합 시뮬레이션형",
+      "difficulty": "beginner",
+      "user_query": "여신 평잔 3억이면 점수가 몇 점인지 계산해줘.",
+      "intent": "기본 점수 계산 확인",
+      "required_inputs": ["구분", "평잔"],
+      "checks": ["한도 적용 여부 확인"]
+    }
+  ]
+}
